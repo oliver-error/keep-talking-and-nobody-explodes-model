@@ -1,5 +1,5 @@
-import time
 from machine import Pin
+import time
 
 ON = 1
 OFF = 0
