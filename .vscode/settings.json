@@ -1,0 +1,8 @@
+{
+    "python.analysis.typeshedPaths": [
+        "typings"
+    ],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingModuleSource": "none"
+    }
+}
